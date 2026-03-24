@@ -1,0 +1,78 @@
+const mockIncidents = [
+  {
+    id: "INC-1001",
+    type: "medical",
+    severity: "high",
+    locationName: "Downtown Station - Platform 2",
+    status: "responding",
+    assignedUnit: "MED-12",
+    eta: "4 min",
+    reportedTime: "09:14",
+    timeline: [
+      { time: "09:14", event: "Emergency call received", status: "open" },
+      { time: "09:16", event: "Unit MED-12 dispatched", status: "dispatched" },
+      { time: "09:18", event: "En route to location", status: "responding" },
+    ],
+  },
+  {
+    id: "INC-1002",
+    type: "fire",
+    severity: "critical",
+    locationName: "Harbor Warehouse Block C",
+    status: "active",
+    assignedUnit: "FIRE-07",
+    eta: "2 min",
+    reportedTime: "08:57",
+    timeline: [
+      { time: "08:57", event: "Smoke reported by security", status: "open" },
+      { time: "08:59", event: "Engine FIRE-07 dispatched", status: "dispatched" },
+      { time: "09:03", event: "Flames confirmed on site", status: "active" },
+    ],
+  },
+  {
+    id: "INC-1003",
+    type: "security breach",
+    severity: "medium",
+    locationName: "City Mall - East Entrance",
+    status: "monitoring",
+    assignedUnit: "SEC-03",
+    eta: "6 min",
+    reportedTime: "09:05",
+    timeline: [
+      { time: "09:05", event: "Suspicious activity reported", status: "open" },
+      { time: "09:08", event: "Patrol unit assigned", status: "dispatched" },
+      { time: "09:12", event: "Area under observation", status: "monitoring" },
+    ],
+  },
+  {
+    id: "INC-1004",
+    type: "water leakage",
+    severity: "low",
+    locationName: "Central Library - Basement Utility Room",
+    status: "open",
+    assignedUnit: "UTIL-21",
+    eta: "11 min",
+    reportedTime: "08:48",
+    timeline: [
+      { time: "08:48", event: "Leak detected by maintenance", status: "open" },
+      { time: "08:52", event: "Utility unit notified", status: "queued" },
+    ],
+  },
+  {
+    id: "INC-1005",
+    type: "power failure",
+    severity: "high",
+    locationName: "Metro Control Grid - Sector 4",
+    status: "responding",
+    assignedUnit: "UTIL-09",
+    eta: "7 min",
+    reportedTime: "09:20",
+    timeline: [
+      { time: "09:20", event: "Power outage reported in multiple blocks", status: "open" },
+      { time: "09:22", event: "Utility team UTIL-09 dispatched", status: "dispatched" },
+      { time: "09:24", event: "Restoration work in progress", status: "responding" },
+    ],
+  },
+];
+
+export default mockIncidents;

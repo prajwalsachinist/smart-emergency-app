@@ -1,0 +1,58 @@
+const mockUnits = [
+  {
+    id: "MED-12",
+    name: "Medic Team 12",
+    type: "medical",
+    status: "en route",
+    currentLocation: "3rd Ave",
+    etaToIncident: "4 min",
+    radioChannel: "CH-1",
+  },
+  {
+    id: "FIRE-07",
+    name: "Engine 7",
+    type: "fire",
+    status: "active",
+    currentLocation: "Harbor District",
+    etaToIncident: "2 min",
+    radioChannel: "CH-3",
+  },
+  {
+    id: "SEC-03",
+    name: "Security Patrol 3",
+    type: "security",
+    status: "monitoring",
+    currentLocation: "City Mall",
+    etaToIncident: "6 min",
+    radioChannel: "CH-4",
+  },
+  {
+    id: "UTIL-21",
+    name: "Utility Team 21",
+    type: "maintenance",
+    status: "dispatched",
+    currentLocation: "Municipal Depot",
+    etaToIncident: "11 min",
+    radioChannel: "CH-2",
+  },
+  {
+    id: "RES-05",
+    name: "Responder Unit 5",
+    type: "rescue",
+    status: "en route",
+    currentLocation: "8th Ave Corridor",
+    etaToIncident: "5 min",
+    radioChannel: "CH-5",
+  },
+  {
+    id: "MED-09",
+    name: "Medic Team 9",
+    type: "medical",
+    status: "available",
+    currentLocation: "North Station",
+    etaToIncident: null,
+    radioChannel: "CH-1",
+  },
+];
+
+export default mockUnits;

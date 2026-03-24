@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+html,
+body {
+  font-family: 'Montserrat', sans-serif !important;
+}
+
+/* Google Maps InfoWindow: remove internal scrollbars for tooltip cards */
+.gm-style .gm-style-iw-d {
+  overflow: hidden !important;
+  max-height: none !important;
+}
+
+.gm-style .gm-style-iw-c {
+  max-height: none !important;
+  padding: 0 !important;
+}
+
+/* Hide InfoWindow close button for pin banners */
+.gm-style .gm-style-iw button.gm-ui-hover-effect {
+  display: none !important;
+}
